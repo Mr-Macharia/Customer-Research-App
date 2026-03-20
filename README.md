@@ -2,6 +2,10 @@
 
 An AI-powered customer research application built with the Agno framework. This workflow performs in-depth customer analysis by conducting parallel research across domains including customer profiles, business goals, and web intelligence, then consolidates findings into actionable insights and task recommendations.
 
+<img width="1453" height="796" alt="image" src="https://github.com/user-attachments/assets/187e1608-1042-4c82-965b-cdedd9d30274" />
+<img width="1453" height="796" alt="image" src="https://github.com/user-attachments/assets/4c484a61-381b-4c99-b5ac-ed84889c4456" />
+
+
 ## What This Code Does
 
 The Customer Research Workflow is designed to provide businesses with deep, actionable insights about their customers. It leverages multiple AI agents working in parallel to research:
